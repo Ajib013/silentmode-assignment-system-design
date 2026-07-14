@@ -1,0 +1,8 @@
+# Ignore the downloaded output files
+storage/
+
+# Ignore Python cache files (standard practice)
+__pycache__/
+
+# Ignore the dummy file (just in case you moved it into this folder)
+file_to_download.txt
